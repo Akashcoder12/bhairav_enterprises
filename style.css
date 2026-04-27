@@ -1,0 +1,81 @@
+body{ 
+  font-family: Arial; 
+  margin: 0;
+ }
+
+header{ 
+  background: #0a3d2e; 
+  color: white; 
+  padding: 20px; 
+  text-align: center; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.header-item img{
+    border-radius: 10%;
+}
+
+.header-item p{
+   font-style: italic;
+    
+}
+
+
+nav{ 
+  background: #145c43; 
+  padding: 10px; 
+  text-align: center;
+}
+
+nav a{ 
+  color: white; 
+  margin: 10px; 
+  text-decoration: none;
+}
+
+.hero{ 
+  padding: 50px; 
+  text-align: center; 
+}
+
+.product{ 
+  display: inline-block; 
+  margin: 20px; 
+  text-align: center; 
+}
+
+.product img { 
+  width: 200px; 
+}
+
+button { 
+  background: green; 
+  color: white; 
+  padding: 10px; 
+  border: none; 
+  cursor: pointer; 
+}
+
+.products{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+#about{
+    text-align: center;
+}
+
+#contact{
+    text-align: center;
+}
+
+footer { 
+  background: #0a3d2e; 
+  color: white; 
+  text-align: center; 
+  padding: 10px; 
+}
